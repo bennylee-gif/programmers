@@ -5,5 +5,3 @@ def solution(arr, queries) :
                 if i % k == 0 :
                     arr[i] += 1
     return arr
-
-print(solution([0, 1, 2, 4, 3]))
